@@ -4,9 +4,12 @@ All notable changes to SajiloSewa are documented here.
 
 ---
 
-## [1.1.0] — 2026-07-09  *(Current)*
+## [1.1.0] — 2026-07-09  *(Current — on `develop`)*
 
 ### Added
+- Branching strategy: `develop → test → prod → main` (see BRANCHES.md)
+- Dockerized with `frontend/Dockerfile`, `backend/Dockerfile`, `docker-compose.yml`
+- `DOCKER.md`, `BRANCHES.md` documentation
 - Clean project restructure with proper folder layout
 - `base.html` template — header/footer shared across all pages
 - `SETUP.md`, `API.md`, `ARCHITECTURE.md`, `CONTRIBUTING.md` documentation

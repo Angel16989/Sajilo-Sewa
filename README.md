@@ -100,6 +100,23 @@ sajilo-sewa/
 
 ---
 
+## Branch Flow
+
+```
+develop  →  test  →  prod  →  main
+```
+
+| Branch | Purpose |
+|--------|---------|
+| `main` | Docs + skeleton only — always clean |
+| `develop` | Daily work / dump |
+| `test` | Verification before promoting |
+| `prod` | Stable, deployable code |
+
+See [BRANCHES.md](BRANCHES.md) for full workflow.
+
+---
+
 ## Built At
 
 Protobytes Hackathon 2025 — Team: Aayam, Aman, Dilasha, Manu

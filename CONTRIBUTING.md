@@ -83,6 +83,13 @@ backend/core/tests.py    ← Django standard location
 
 ---
 
+## Branching
+
+See [BRANCHES.md](BRANCHES.md) for the full branching strategy.  
+Short version: always work on `develop`, never push directly to `main` or `prod`.
+
+---
+
 ## Reporting Issues
 
 Open a GitHub issue with:
