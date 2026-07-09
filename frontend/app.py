@@ -8,7 +8,7 @@ import requests
 from io import BytesIO
 from werkzeug.utils import secure_filename
 
-DJANGO_BACKEND = os.getenv("DJANGO_BACKEND", "http://127.0.0.1:8000")
+DJANGO_BACKEND = os.getenv("DJANGO_BACKEND", "http://127.0.0.1:8001")
 DATA_DIR = os.path.join(os.path.dirname(__file__), "data")
 UPLOAD_DIR = os.path.join(os.path.dirname(__file__), "uploads")
 ALLOWED_EXTENSIONS = {"pdf", "png", "jpg", "jpeg", "doc", "docx"}
@@ -180,8 +180,8 @@ def api_query():
     try:
         r = requests.post(
             f"{DJANGO_BACKEND}/speak/",
-            data={"speechText": question, "language": "en"},
-            timeout=30,
+            data={"speechText": question, "language": "en", "audio": "false"},
+            timeout=120,
         )
         r.raise_for_status()
         return jsonify({"answer": r.json().get("response_text", "No answer returned.")})

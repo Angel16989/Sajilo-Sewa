@@ -21,14 +21,14 @@ echo ""
 echo "  [2/2] Starting servers..."
 echo ""
 echo "     Frontend  →  http://localhost:5000"
-echo "     Backend   →  http://localhost:8000  (internal)"
+echo "     Backend   →  http://localhost:8001  (internal)"
 echo ""
 echo "  Press Ctrl+C to stop both servers."
 echo ""
 
 # Start Django backend in background
 cd "$SCRIPT_DIR/backend"
-python3 manage.py runserver 8000 --noreload 2>&1 | sed 's/^/  [django] /' &
+python3 manage.py runserver 8001 --noreload 2>&1 | sed 's/^/  [django] /' &
 DJANGO_PID=$!
 
 # Give Django a moment to start

@@ -14,7 +14,6 @@ logger = logging.getLogger(__name__)
 
 
 def _strip_markdown(text: str) -> str:
-    """Remove bold/italic markers so gTTS doesn't read asterisks aloud."""
     text = re.sub(r"\*\*(.*?)\*\*", r"\1", text)
     text = re.sub(r"\*(.*?)\*", r"\1", text)
     return text.strip()
@@ -35,17 +34,25 @@ def speak_text(request):
 
     language = (request.POST.get("language") or "en").strip().lower()
     tts_lang = "ne" if language == "ne" else "en"
+    wants_audio = (request.POST.get("audio") or "true").strip().lower() not in {"0", "false", "no"}
 
     try:
         answer = query_rag(user_text)
 
-        Chat.objects.create(user_message=user_text, bot_response=answer)
+        try:
+            Chat.objects.create(user_message=user_text, bot_response=answer)
+        except Exception as exc:
+            logger.warning("Could not save chat history: %s", exc)
 
-        tts = gTTS(text=_strip_markdown(answer), lang=tts_lang, slow=False)
-        tts.save("voice.mp3")
-
-        with open("voice.mp3", "rb") as f:
-            audio_b64 = base64.b64encode(f.read()).decode("utf-8")
+        audio_b64 = ""
+        if wants_audio:
+            try:
+                tts = gTTS(text=_strip_markdown(answer), lang=tts_lang, slow=False)
+                tts.save("voice.mp3")
+                with open("voice.mp3", "rb") as f:
+                    audio_b64 = base64.b64encode(f.read()).decode("utf-8")
+            except Exception as exc:
+                logger.warning("Could not generate speech audio: %s", exc)
 
         return JsonResponse({"response_text": answer, "audio_base64": audio_b64})
 
