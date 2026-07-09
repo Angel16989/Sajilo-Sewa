@@ -1,0 +1,15 @@
+# SajiloSewa — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Web frameworks
+Flask==3.1.3
+Django==6.0.7
+Werkzeug==3.1.8
+
+# AI / speech
+openai==2.44.0
+gTTS==2.5.4
+
+# Utilities
+python-dotenv==1.2.2
+requests==2.32.5

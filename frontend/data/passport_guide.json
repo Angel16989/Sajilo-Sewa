@@ -1,0 +1,128 @@
+{
+    "metadata": {
+        "title": "Nepal e-Passport Guide",
+        "version": "1.0",
+        "last_updated": "2026-02-11",
+        "source": "Department of Passports, Nepal"
+    },
+    "contact_information": {
+        "enquiry_phone": "+977-1-5970330",
+        "country": "Nepal"
+    },
+    "statistics": {
+        "total_e_passports_produced": 5034751,
+        "as_of": "Kartik 2082"
+    },
+    "passport_services": [
+        {
+            "id": "ordinary_passport",
+            "title": "Ordinary Passport Application Process",
+            "type": "process",
+            "steps": [
+                {
+                    "step_number": 1,
+                    "title": "Fill Online Application",
+                    "description": "Complete the pre-enrolment form online and book an appointment. Download or print the form with barcode and QR code."
+                },
+                {
+                    "step_number": 2,
+                    "title": "Visit Enrolment Centre",
+                    "description": "Submit original documents. Process includes form verification, revenue payment, biometric capture."
+                },
+                {
+                    "step_number": 3,
+                    "title": "Passport Collection",
+                    "description": "Collect passport after receiving SMS/email notification."
+                }
+            ]
+        },
+        {
+            "id": "application_locations",
+            "title": "Where to Apply",
+            "type": "information",
+            "inside_nepal": "District or Area Administration Offices.",
+            "outside_nepal": "Nepali Embassy or Consulate in your country of residence."
+        }
+    ],
+    "required_documents": {
+        "within_nepal": [
+            "Application form with barcode and QR code",
+            "Original Citizenship Certificate or Minor Identity Card",
+            "Original old passport (if renewal)",
+            "National Identity Card (NID)",
+            "Revenue payment receipt"
+        ],
+        "from_abroad": [
+            "Application form with barcode and QR code",
+            "Original Citizenship Certificate or Minor Identity Card",
+            "Original current passport",
+            "Revenue payment receipt",
+            "Additional documents if required"
+        ],
+        "minors": [
+            "Minor Identity Card verification",
+            "Parents' Citizenship Certificates",
+            "Birth Certificate (if born abroad)",
+            "Parents' passports (copies)",
+            "Marriage registration certificate (if required)"
+        ],
+        "special_cases": [
+            "Educational certificate (if DOB mismatch)",
+            "Pension documents (if DOB mismatch)",
+            "Marriage certificate (surname addition)",
+            "Divorce certificate (surname removal)"
+        ]
+    },
+    "passport_fees": [
+        {
+            "category": "New/Renewal - Adult",
+            "fees": {
+                "34_pages": 12000,
+                "66_pages": 20000,
+                "currency": "NPR"
+            }
+        },
+        {
+            "category": "New/Renewal - Minor under 10",
+            "fees": {
+                "34_pages": 9500,
+                "66_pages": 14500,
+                "currency": "NPR"
+            }
+        },
+        {
+            "category": "Lost/Damaged Passport",
+            "fees": {
+                "34_pages": 17000,
+                "66_pages": 25000,
+                "currency": "NPR"
+            }
+        },
+        {
+            "category": "Official Error",
+            "fees": {
+                "34_pages": 0,
+                "66_pages": 0,
+                "currency": "NPR"
+            }
+        }
+    ],
+    "faqs": [
+        {
+            "question": "What is an Electronic Passport?",
+            "answer": "An e-passport contains an embedded electronic chip storing biometric and personal information securely."
+        },
+        {
+            "question": "When should a passport be renewed?",
+            "answer": "Renew if validity is less than one year, pages are full, damaged, or details need correction."
+        },
+        {
+            "question": "How long does it take to receive a passport?",
+            "answer": "Typically 2 working days at central offices and 15–45 days at district offices."
+        },
+        {
+            "question": "Is NID mandatory?",
+            "answer": "Yes, National Identity Number is required for e-passport application."
+        }
+    ]
+}
